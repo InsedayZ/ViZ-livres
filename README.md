@@ -15,7 +15,7 @@ Une application simple pour analyser une collection de livres avec des graphique
 
 ![Interface](viz_livres.png)
 
-**🚀 Voir l'application en ligne :** [Ici!](https://viz-livres.streamlit.app/)
+**🚀 Voir l'application en ligne :** **[Ici!](https://viz-livres.streamlit.app/)**
 
 ## 💻 Comment utiliser l'application
 
